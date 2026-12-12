@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="Profile Banner" width="100%" />
+  <img src="banner.jpg.jpg" alt="Profile Banner" width="100%" />
 </p>
 ### Hi there, I'm Amritendu Hait 👋
 
