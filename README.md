@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.jpg" alt="Profile Banner" width="100%" />
+</p>
 ### Hi there, I'm Amritendu Hait 👋
 
 M.Sc. Data Science student at **Chennai Mathematical Institute (CMI)** with an advanced pure and applied mathematics background from **Indian Statistical Institute (ISI) Kolkata** and CMI. Passionate about probability theory, statistical modeling, simulation, and quantitative problem-solving.
